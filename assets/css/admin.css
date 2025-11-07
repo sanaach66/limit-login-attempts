@@ -1,0 +1,234 @@
+/**
+ * Admin Styles for Limit Login Attempts
+ *
+ * @package Limit_Login_Attempts
+ */
+
+/* Main Admin Wrapper */
+.lla-admin-wrap {
+	max-width: 1200px;
+}
+
+.lla-admin-wrap h1 {
+	margin-bottom: 20px;
+}
+
+/* Admin Content Layout */
+.lla-admin-content {
+	display: grid;
+	gap: 20px;
+}
+
+/* Settings Section */
+.lla-settings-section {
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.lla-settings-section h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #eee;
+}
+
+.lla-settings-section form {
+	margin-top: 20px;
+}
+
+.lla-settings-section .form-table th {
+	padding-left: 0;
+}
+
+/* Lockouts Section */
+.lla-lockouts-section {
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.lla-section-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #eee;
+}
+
+.lla-section-header h2 {
+	margin: 0;
+}
+
+.lla-reset-all-btn {
+	background: #dc3232;
+	border-color: #dc3232;
+	color: #fff;
+}
+
+.lla-reset-all-btn:hover {
+	background: #c62d2d;
+	border-color: #c62d2d;
+	color: #fff;
+}
+
+/* Lockouts Table */
+.lla-lockouts-table {
+	margin-top: 0;
+}
+
+.lla-lockouts-table th {
+	font-weight: 600;
+}
+
+.lla-lockouts-table td {
+	vertical-align: middle;
+}
+
+.lla-reset-lockout-btn {
+	background: #2271b1;
+	border-color: #2271b1;
+	color: #fff;
+	padding: 4px 12px;
+	height: auto;
+	line-height: 1.5;
+}
+
+.lla-reset-lockout-btn:hover {
+	background: #135e96;
+	border-color: #135e96;
+	color: #fff;
+}
+
+/* No Lockouts Message */
+.lla-no-lockouts {
+	text-align: center;
+	padding: 40px 20px;
+	background: #f9f9f9;
+	border: 1px dashed #ccd0d4;
+	border-radius: 4px;
+}
+
+.lla-no-lockouts p {
+	margin: 0;
+	color: #646970;
+	font-size: 14px;
+}
+
+/* Statistics Section */
+.lla-stats-section {
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.lla-stats-section h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #eee;
+}
+
+.lla-stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 20px;
+	margin-top: 20px;
+}
+
+.lla-stat-box {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	padding: 20px;
+	border-radius: 8px;
+	text-align: center;
+	color: #fff;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.lla-stat-box:nth-child(2) {
+	background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.lla-stat-value {
+	font-size: 36px;
+	font-weight: 700;
+	line-height: 1;
+	margin-bottom: 8px;
+}
+
+.lla-stat-label {
+	font-size: 14px;
+	opacity: 0.9;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+/* Loading State */
+.lla-loading {
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+/* Success/Error Messages */
+.lla-message {
+	padding: 12px 16px;
+	margin: 15px 0;
+	border-left: 4px solid;
+	border-radius: 2px;
+	background: #fff;
+}
+
+.lla-message.success {
+	border-left-color: #46b450;
+	background: #ecf7ed;
+	color: #1e4620;
+}
+
+.lla-message.error {
+	border-left-color: #dc3232;
+	background: #fef7f7;
+	color: #761919;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 782px) {
+	.lla-section-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 10px;
+	}
+
+	.lla-reset-all-btn {
+		width: 100%;
+	}
+
+	.lla-lockouts-table {
+		font-size: 13px;
+	}
+
+	.lla-stat-value {
+		font-size: 28px;
+	}
+
+	.lla-stat-label {
+		font-size: 12px;
+	}
+}
+
+/* Animation for row removal */
+@keyframes fadeOut {
+	from {
+		opacity: 1;
+		transform: translateX(0);
+	}
+	to {
+		opacity: 0;
+		transform: translateX(-20px);
+	}
+}
+
+.lla-removing {
+	animation: fadeOut 0.3s ease-out forwards;
+}
